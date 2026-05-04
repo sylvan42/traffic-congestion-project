@@ -1,0 +1,79 @@
+{
+  "rows": 3600,
+  "columns": 15,
+  "date_count": 5,
+  "stream_count": 8,
+  "missing_values": 0,
+  "duplicate_rows": 0,
+  "duplicate_key_rows": 0,
+  "negative_flow_rows": 0,
+  "negative_queue_rows": 0,
+  "weekend_values": [
+    0,
+    1
+  ],
+  "directions": [
+    "east",
+    "north",
+    "south",
+    "west"
+  ],
+  "movements": [
+    "left_straight",
+    "right"
+  ],
+  "dates": [
+    "2026-04-11",
+    "2026-04-12",
+    "2026-04-13",
+    "2026-04-14",
+    "2026-04-15"
+  ],
+  "day_name_mismatches": 0,
+  "counts_per_stream": [
+    {
+      "direction": "east",
+      "movement": "left_straight",
+      "rows": 450
+    },
+    {
+      "direction": "east",
+      "movement": "right",
+      "rows": 450
+    },
+    {
+      "direction": "north",
+      "movement": "left_straight",
+      "rows": 450
+    },
+    {
+      "direction": "north",
+      "movement": "right",
+      "rows": 450
+    },
+    {
+      "direction": "south",
+      "movement": "left_straight",
+      "rows": 450
+    },
+    {
+      "direction": "south",
+      "movement": "right",
+      "rows": 450
+    },
+    {
+      "direction": "west",
+      "movement": "left_straight",
+      "rows": 450
+    },
+    {
+      "direction": "west",
+      "movement": "right",
+      "rows": 450
+    }
+  ],
+  "gap_distribution_minutes": {
+    "2.0": 3480
+  },
+  "non_two_minute_gaps": 0
+}

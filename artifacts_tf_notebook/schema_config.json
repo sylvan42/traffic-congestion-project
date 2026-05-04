@@ -1,0 +1,45 @@
+{
+  "feature_cols": [
+    "flow_veh_2_min",
+    "queue_length_vehicles",
+    "minute_sin",
+    "minute_cos",
+    "dow_sin",
+    "dow_cos",
+    "weekend",
+    "dir_code",
+    "dir_east",
+    "dir_north",
+    "dir_south",
+    "dir_west",
+    "mov_code",
+    "mov_left_straight",
+    "mov_right"
+  ],
+  "target_cols": [
+    "flow_veh_2_min",
+    "queue_length_vehicles"
+  ],
+  "lookback": 10,
+  "horizon_steps": [
+    1,
+    3,
+    5
+  ],
+  "step_minutes": 2,
+  "scaler_mean": [
+    9.487037037037037,
+    12.519907407407407
+  ],
+  "scaler_scale": [
+    11.979682588639573,
+    12.815195407201559
+  ],
+  "training_config": {
+    "units": 96,
+    "dropout": 0.3,
+    "recurrent_dropout": 0.1,
+    "l2_lambda": 5e-05,
+    "learning_rate": 0.0005
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "row_count": 3600,
+  "column_count": 15,
+  "null_count": 0,
+  "nulls_by_column": {},
+  "duplicate_row_count": 0,
+  "duplicate_key_count": 0,
+  "date_mismatch_count": 0,
+  "day_mismatch_count": 0,
+  "weekend_mismatch_count": 0,
+  "start_min_mismatch_count": 0,
+  "interval_mismatch_count": 0,
+  "session_label_mismatch_count": 0,
+  "bad_group_size_count": 0,
+  "group_size_distribution": {
+    "8": 450
+  },
+  "queue_stats": {
+    "count": 3600.0,
+    "mean": 15.72,
+    "std": 16.111360173687714,
+    "min": 0.0,
+    "25%": 5.0,
+    "50%": 11.0,
+    "75%": 21.0,
+    "max": 122.0
+  },
+  "flow_stats": {
+    "count": 3600.0,
+    "mean": 10.434166666666666,
+    "std": 14.444309102025025,
+    "min": 0.0,
+    "25%": 0.0,
+    "50%": 5.0,
+    "75%": 15.0,
+    "max": 110.0
+  },
+  "queue_zero_count": 293,
+  "flow_zero_count": 1243,
+  "queue_ge_50_flow_le_5_count": 94,
+  "flow_ge_50_queue_eq_0_count": 34,
+  "top_queue_rows": [
+    {
+      "abs_datetime": "2026-04-14 18:50:00",
+      "date": "2026-04-14 00:00:00",
+      "day": "Tuesday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 11,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 122,
+      "flow_veh_2_min": 42
+    },
+    {
+      "abs_datetime": "2026-04-14 19:08:00",
+      "date": "2026-04-14 00:00:00",
+      "day": "Tuesday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 20,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 106,
+      "flow_veh_2_min": 110
+    },
+    {
+      "abs_datetime": "2026-04-15 19:08:00",
+      "date": "2026-04-15 00:00:00",
+      "day": "Wednesday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 20,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 106,
+      "flow_veh_2_min": 110
+    },
+    {
+      "abs_datetime": "2026-04-14 19:28:00",
+      "date": "2026-04-14 00:00:00",
+      "day": "Tuesday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 30,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 104,
+      "flow_veh_2_min": 78
+    },
+    {
+      "abs_datetime": "2026-04-15 19:28:00",
+      "date": "2026-04-15 00:00:00",
+      "day": "Wednesday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 30,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 104,
+      "flow_veh_2_min": 38
+    },
+    {
+      "abs_datetime": "2026-04-14 18:48:00",
+      "date": "2026-04-14 00:00:00",
+      "day": "Tuesday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 10,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 99,
+      "flow_veh_2_min": 0
+    },
+    {
+      "abs_datetime": "2026-04-15 18:50:00",
+      "date": "2026-04-15 00:00:00",
+      "day": "Wednesday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 11,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 98,
+      "flow_veh_2_min": 42
+    },
+    {
+      "abs_datetime": "2026-04-14 19:22:00",
+      "date": "2026-04-14 00:00:00",
+      "day": "Tuesday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 27,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 97,
+      "flow_veh_2_min": 92
+    },
+    {
+      "abs_datetime": "2026-04-15 19:22:00",
+      "date": "2026-04-15 00:00:00",
+      "day": "Wednesday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 27,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 97,
+      "flow_veh_2_min": 92
+    },
+    {
+      "abs_datetime": "2026-04-14 19:14:00",
+      "date": "2026-04-14 00:00:00",
+      "day": "Tuesday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 23,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 91,
+      "flow_veh_2_min": 38
+    }
+  ],
+  "top_flow_rows": [
+    {
+      "abs_datetime": "2026-04-14 19:08:00",
+      "date": "2026-04-14 00:00:00",
+      "day": "Tuesday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 20,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 106,
+      "flow_veh_2_min": 110
+    },
+    {
+      "abs_datetime": "2026-04-15 19:08:00",
+      "date": "2026-04-15 00:00:00",
+      "day": "Wednesday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 20,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 106,
+      "flow_veh_2_min": 110
+    },
+    {
+      "abs_datetime": "2026-04-13 19:06:00",
+      "date": "2026-04-13 00:00:00",
+      "day": "Monday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 19,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 57,
+      "flow_veh_2_min": 107
+    },
+    {
+      "abs_datetime": "2026-04-13 18:38:00",
+      "date": "2026-04-13 00:00:00",
+      "day": "Monday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 5,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 42,
+      "flow_veh_2_min": 95
+    },
+    {
+      "abs_datetime": "2026-04-13 19:22:00",
+      "date": "2026-04-13 00:00:00",
+      "day": "Monday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 27,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 77,
+      "flow_veh_2_min": 94
+    },
+    {
+      "abs_datetime": "2026-04-14 19:20:00",
+      "date": "2026-04-14 00:00:00",
+      "day": "Tuesday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 26,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 90,
+      "flow_veh_2_min": 92
+    },
+    {
+      "abs_datetime": "2026-04-14 19:22:00",
+      "date": "2026-04-14 00:00:00",
+      "day": "Tuesday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 27,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 97,
+      "flow_veh_2_min": 92
+    },
+    {
+      "abs_datetime": "2026-04-15 19:22:00",
+      "date": "2026-04-15 00:00:00",
+      "day": "Wednesday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 27,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 97,
+      "flow_veh_2_min": 92
+    },
+    {
+      "abs_datetime": "2026-04-14 18:46:00",
+      "date": "2026-04-14 00:00:00",
+      "day": "Tuesday",
+      "time_of_day": "Evening_peak",
+      "interval_id": 9,
+      "direction": "east",
+      "movement": "left_straight",
+      "queue_length_vehicles": 84,
+      "flow_veh_2_min": 88
+    },
+    {
+      "abs_datetime": "2026-04-13 07:16:00",
+      "date": "2026-04-13 00:00:00",
+      "day": "Monday",
+      "time_of_day": "Morning_peak",
+      "interval_id": 9,
+      "direction": "south",
+      "movement": "left_straight",
+      "queue_length_vehicles": 0,
+      "flow_veh_2_min": 87
+    }
+  ]
+}

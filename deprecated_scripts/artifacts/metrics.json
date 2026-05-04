@@ -1,0 +1,31 @@
+{
+  "horizons_steps": [
+    1,
+    3,
+    5
+  ],
+  "step_minutes": 2,
+  "by_horizon": {
+    "1": {
+      "minutes_ahead": 2,
+      "flow_mae": 12.442154884338379,
+      "flow_rmse": 16.20554542541504,
+      "queue_mae": 11.247788429260254,
+      "queue_rmse": 15.467204093933105
+    },
+    "3": {
+      "minutes_ahead": 6,
+      "flow_mae": 12.68679141998291,
+      "flow_rmse": 16.83359146118164,
+      "queue_mae": 12.442145347595215,
+      "queue_rmse": 17.264347076416016
+    },
+    "5": {
+      "minutes_ahead": 10,
+      "flow_mae": 12.39424991607666,
+      "flow_rmse": 17.121219635009766,
+      "queue_mae": 13.0927734375,
+      "queue_rmse": 17.57819175720215
+    }
+  }
+}
