@@ -1,0 +1,15 @@
+.DS_Store
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+.venv_sys/
+.venv_tf/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
